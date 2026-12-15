@@ -2,4 +2,7 @@
   <Folder Name="/src/">
     <Project Path="src/CommandCenter.Api/CommandCenter.Api.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CommandCenter.UnitTests/CommandCenter.UnitTests.csproj" Id="b3ef144f-83ca-434e-9040-103a933d5eff" />
+  </Folder>
 </Solution>
